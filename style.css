@@ -1,0 +1,125 @@
+body {
+  font-family: "Georgia", serif;
+  background: #f3f8f2;
+  padding: 20px;
+  max-width: 750px;
+  margin: auto;
+  color: #2f4f2f;
+}
+
+h1 {
+  text-align: center;
+  color: #2e5e2e;
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+/* Garden border motif */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-repeat: no-repeat;
+  opacity: 0.08;
+  pointer-events: none;
+}
+
+.progress-container {
+  width: 100%;
+  background: #dce8d6;
+  border-radius: 20px;
+  margin: 20px 0;
+  height: 18px;
+  border: 1px solid #b7cbb1;
+}
+
+.progress-bar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #6fa96f, #4f8a4f);
+  border-radius: 20px;
+  transition: width 0.4s ease;
+}
+
+.question {
+  margin-bottom: 25px;
+  background: #e9f3e4;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #c7d8c2;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.answers {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.answer-option {
+  background: #f6fbf4;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: 0.2s;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.answer-option:hover {
+  border-color: #6fa96f;
+  transform: scale(1.02);
+}
+
+.answer-option img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  filter: brightness(0.95);
+}
+
+.answer-option div {
+  padding: 10px;
+  text-align: center;
+  font-weight: bold;
+  color: #2f4f2f;
+}
+
+#result {
+  display: none;
+  margin-top: 40px;
+  padding: 25px;
+  background: #f0f7ed;
+  border-radius: 12px;
+  border: 1px solid #c7d8c2;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+#result img {
+  width: 260px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  border: 3px solid #6fa96f;
+}
+
+#retake {
+  margin-top: 20px;
+  padding: 12px 20px;
+  background: #6fa96f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+}
+
+#retake:hover {
+  background: #4f8a4f;
+}
